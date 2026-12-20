@@ -1,0 +1,42 @@
+qemu-system-aarch64: warning: bcm2711 dtc: brcm,bcm2711-pcie has been disabled!
+qemu-system-aarch64: warning: bcm2711 dtc: brcm,bcm2711-rng200 has been disabled!
+qemu-system-aarch64: warning: bcm2711 dtc: brcm,bcm2711-thermal has been disabled!
+qemu-system-aarch64: warning: bcm2711 dtc: brcm,bcm2711-genet-v5 has been disabled!
+
+
+U-Boot 2024.10 (Dec 20 2026 - 22:00:19 +0500)
+
+DRAM:  960 MiB
+RPI 4 Model B (0xb03115)
+Core:  173 devices, 14 uclasses, devicetree: board
+MMC:   mmc@7e300000: 0, mmc@7e340000: 1
+Loading Environment from FAT... MMC: no card present
+** Bad device specification mmc 0 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   No ethernet found.
+
+starting USB...
+Bus usb@7e980000: USB DWC2
+scanning bus usb@7e980000 for devices... 1 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot:  0 
+MMC: no card present
+MMC: no card present
+No EFI system partition
+No EFI system partition
+Failed to persist EFI variables
+Missing RNG device for EFI_RNG_PROTOCOL
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+No ethernet found.
+No ethernet found.
+U-Boot> cyclic function video_init took too long: 5019us vs 5000us max
+QEMU: Terminated
