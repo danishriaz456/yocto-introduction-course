@@ -1,0 +1,382 @@
+ ../../../../qemu-out/usr/local/bin/qemu-system-aarch64 -M virt -cpu cortex-a72 -m 1G -nographic -kernel Image -append "console=ttyAMA0 earlycon keep_bootcon"
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd083]
+[    0.000000] Linux version 6.18.70-v8-danish+ (danish@danish-HP-EliteBook-830-G6) (aarch64-linux-gcc.br_real (Buildroot 2021.11-12449-g1bef613319) 13.3.0, GNU ld (GNU Binutils) 2.41) #1 SMP PREEMPT Thu Dec 24 02:08:53 PKT 2026
+[    0.000000] KASLR enabled
+[    0.000000] random: crng init done
+[    0.000000] Machine model: linux,dummy-virt
+[    0.000000] earlycon: pl11 at MMIO 0x0000000009000000 (options '')
+[    0.000000] printk: legacy bootconsole [pl11] enabled
+[    0.000000] printk: debug: skip boot console de-registration.
+[    0.000000] efi: UEFI not found.
+[    0.000000] OF: reserved mem: Reserved memory: No reserved-memory node in the DT
+[    0.000000] NUMA: Faking a node at [mem 0x0000000040000000-0x000000007fffffff]
+[    0.000000] NODE_DATA(0) allocated [mem 0x7fdfa300-0x7fdfd07f]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000040000000-0x000000007fffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x000000007fffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x000000007fffffff]
+[    0.000000] cma: Reserved 5 MiB at 0x000000007e400000
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 33 pages/cpu s96664 r8192 d30312 u135168
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: detected: Spectre-v2
+[    0.000000] CPU features: detected: Spectre-v3a
+[    0.000000] CPU features: detected: Spectre-v4
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000] CPU features: detected: ARM erratum 1742098
+[    0.000000] CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[    0.000000] alternatives: applying boot alternatives
+[    0.000000] Kernel command line: console=ttyAMA0 earlycon keep_bootcon
+[    0.000000] printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+[    0.000000] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.000000] Fallback order for Node 0: 0 
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 262144
+[    0.000000] Policy zone: DMA
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] ftrace: allocating 47219 entries in 186 pages
+[    0.000000] ftrace: allocated 186 pages with 5 groups
+[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU event tracing is enabled.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=4 to nr_cpu_ids=1.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=1
+[    0.000000] RCU Tasks: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+[    0.000000] RCU Tasks Rude: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+[    0.000000] RCU Tasks Trace: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GICv2m: range[mem 0x08020000-0x08020fff], SPI[80:143]
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.000000] arch_timer: cp15 timer running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000135] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.015244] Console: colour dummy device 80x25
+[    0.018538] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.019947] pid_max: default: 32768 minimum: 301
+[    0.022913] LSM: initializing lsm=capability
+[    0.029069] VFS: Disk quotas dquot_6.6.0
+[    0.029603] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.030892] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.031316] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.093435] rcu: Hierarchical SRCU implementation.
+[    0.094101] rcu: 	Max phase no-delay instances is 1000.
+[    0.101392] EFI services will not be available.
+[    0.102872] smp: Bringing up secondary CPUs ...
+[    0.104309] smp: Brought up 1 node, 1 CPU
+[    0.104619] SMP: Total of 1 processors activated.
+[    0.105053] CPU: All CPU(s) started at EL1
+[    0.105842] CPU features: detected: 32-bit EL0 Support
+[    0.106213] CPU features: detected: 32-bit EL1 Support
+[    0.108518] CPU features: detected: CRC32 instructions
+[    0.109258] CPU features: detected: PMUv3
+[    0.124005] alternatives: applying system-wide alternatives
+[    0.164217] Memory: 985048K/1048576K available (15040K kernel code, 2450K rwdata, 5148K rodata, 5696K init, 513K bss, 50348K reserved, 8192K cma-reserved)
+[    0.208481] devtmpfs: initialized
+[    0.241144] Enabled cp15_barrier support
+[    0.241762] Enabled setend support
+[    0.247337] posixtimers hash table entries: 512 (order: 1, 8192 bytes, linear)
+[    0.248443] futex hash table entries: 256 (16384 bytes on 1 NUMA nodes, total 16 KiB, linear).
+[    0.254345] 2G module region forced by RANDOMIZE_MODULE_REGION_FULL
+[    0.255419] 0 pages in range for non-PLT usage
+[    0.255550] 517008 pages in range for PLT usage
+[    0.262182] pinctrl core: initialized pinctrl subsystem
+[    0.276340] DMI not present or invalid.
+[    0.301146] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.320125] DMA: preallocated 128 KiB GFP_KERNEL pool for atomic allocations
+[    0.323386] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.325652] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.326968] audit: initializing netlink subsys (disabled)
+[    0.331144] audit: type=2000 audit(0.296:1): state=initialized audit_enabled=0 res=1
+[    0.336813] thermal_sys: Registered thermal governor 'step_wise'
+[    0.337239] cpuidle: using governor menu
+[    0.339819] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.340862] ASID allocator initialised with 32768 entries
+[    0.343492] Serial: AMBA PL011 UART driver
+[    0.402961] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 13, base_baud = 0) is a PL011 rev1
+[    0.406868] printk: console [ttyAMA0] enabled
+[    0.406868] printk: console [ttyAMA0] enabled
+[    0.459805] iommu: Default domain type: Translated
+[    0.459805] iommu: Default domain type: Translated
+[    0.460567] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.460567] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.467665] SCSI subsystem initialized
+[    0.467665] SCSI subsystem initialized
+[    0.470883] usbcore: registered new interface driver usbfs
+[    0.470883] usbcore: registered new interface driver usbfs
+[    0.476289] usbcore: registered new interface driver hub
+[    0.476289] usbcore: registered new interface driver hub
+[    0.477722] usbcore: registered new device driver usb
+[    0.477722] usbcore: registered new device driver usb
+[    0.484006] pps_core: LinuxPPS API ver. 1 registered
+[    0.484006] pps_core: LinuxPPS API ver. 1 registered
+[    0.484587] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.484587] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.485709] PTP clock support registered
+[    0.485709] PTP clock support registered
+[    0.534908] vgaarb: loaded
+[    0.534908] vgaarb: loaded
+[    0.544161] clocksource: Switched to clocksource arch_sys_counter
+[    0.544161] clocksource: Switched to clocksource arch_sys_counter
+[    0.625300] NET: Registered PF_INET protocol family
+[    0.625300] NET: Registered PF_INET protocol family
+[    0.632824] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.632824] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.653672] tcp_listen_portaddr_hash hash table entries: 512 (order: 1, 8192 bytes, linear)
+[    0.653672] tcp_listen_portaddr_hash hash table entries: 512 (order: 1, 8192 bytes, linear)
+[    0.655093] TCP established hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.655093] TCP established hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.664196] TCP bind hash table entries: 8192 (order: 6, 262144 bytes, linear)
+[    0.664196] TCP bind hash table entries: 8192 (order: 6, 262144 bytes, linear)
+[    0.665439] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.665439] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.673286] MPTCP token hash table entries: 1024 (order: 3, 24576 bytes, linear)
+[    0.673286] MPTCP token hash table entries: 1024 (order: 3, 24576 bytes, linear)
+[    0.675140] UDP hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.675140] UDP hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.680313] UDP-Lite hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.680313] UDP-Lite hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.688909] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.688909] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.701011] RPC: Registered named UNIX socket transport module.
+[    0.701011] RPC: Registered named UNIX socket transport module.
+[    0.701818] RPC: Registered udp transport module.
+[    0.701818] RPC: Registered udp transport module.
+[    0.702375] RPC: Registered tcp transport module.
+[    0.702375] RPC: Registered tcp transport module.
+[    0.703149] RPC: Registered tcp-with-tls transport module.
+[    0.703149] RPC: Registered tcp-with-tls transport module.
+[    0.707990] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.707990] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.708975] PCI: CLS 0 bytes, default 64
+[    0.708975] PCI: CLS 0 bytes, default 64
+[    0.711944] kvm [1]: HYP mode not available
+[    0.711944] kvm [1]: HYP mode not available
+[    1.982888] Initialise system trusted keyrings
+[    1.982888] Initialise system trusted keyrings
+[    1.988245] workingset: timestamp_bits=42 max_order=18 bucket_order=0
+[    1.988245] workingset: timestamp_bits=42 max_order=18 bucket_order=0
+[    2.001145] NFS: Registering the id_resolver key type
+[    2.001145] NFS: Registering the id_resolver key type
+[    2.002479] Key type id_resolver registered
+[    2.002479] Key type id_resolver registered
+[    2.003029] Key type id_legacy registered
+[    2.003029] Key type id_legacy registered
+[    2.008146] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[    2.008146] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[    2.008892] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[    2.008892] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[    2.020541] Key type asymmetric registered
+[    2.020541] Key type asymmetric registered
+[    2.021313] Asymmetric key parser 'x509' registered
+[    2.021313] Asymmetric key parser 'x509' registered
+[    2.022457] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 246)
+[    2.022457] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 246)
+[    2.024562] io scheduler mq-deadline registered
+[    2.024562] io scheduler mq-deadline registered
+[    2.025191] io scheduler kyber registered
+[    2.025191] io scheduler kyber registered
+[    2.026095] io scheduler bfq registered
+[    2.026095] io scheduler bfq registered
+[    2.033190] ledtrig-cpu: registered to indicate activity on CPUs
+[    2.033190] ledtrig-cpu: registered to indicate activity on CPUs
+[    2.061859] vc-mem: phys_addr:0x00000000 mem_base=0x00000000 mem_size:0x00000000(0 MiB)
+[    2.061859] vc-mem: phys_addr:0x00000000 mem_base=0x00000000 mem_size:0x00000000(0 MiB)
+[    2.110004] brd: module loaded
+[    2.110004] brd: module loaded
+[    2.157348] loop: module loaded
+[    2.157348] loop: module loaded
+[    2.167173] Loading iSCSI transport class v2.0-870.
+[    2.167173] Loading iSCSI transport class v2.0-870.
+[    2.206073] usbcore: registered new interface driver lan78xx
+[    2.206073] usbcore: registered new interface driver lan78xx
+[    2.207566] usbcore: registered new interface driver smsc95xx
+[    2.207566] usbcore: registered new interface driver smsc95xx
+[    2.211271] dwc_otg: version 3.00a 10-AUG-2012 (platform bus)
+[    2.211271] dwc_otg: version 3.00a 10-AUG-2012 (platform bus)
+[    2.222805] usbcore: registered new interface driver uas
+[    2.222805] usbcore: registered new interface driver uas
+[    2.224882] usbcore: registered new interface driver usb-storage
+[    2.224882] usbcore: registered new interface driver usb-storage
+[    2.233282] mousedev: PS/2 mouse device common for all mice
+[    2.233282] mousedev: PS/2 mouse device common for all mice
+[    2.250830] sdhci: Secure Digital Host Controller Interface driver
+[    2.250830] sdhci: Secure Digital Host Controller Interface driver
+[    2.252400] sdhci: Copyright(c) Pierre Ossman
+[    2.252400] sdhci: Copyright(c) Pierre Ossman
+[    2.255025] sdhci-pltfm: SDHCI platform and OF driver helper
+[    2.255025] sdhci-pltfm: SDHCI platform and OF driver helper
+[    2.260131] hid: raw HID events driver (C) Jiri Kosina
+[    2.260131] hid: raw HID events driver (C) Jiri Kosina
+[    2.263079] usbcore: registered new interface driver usbhid
+[    2.263079] usbcore: registered new interface driver usbhid
+[    2.264498] usbhid: USB HID core driver
+[    2.264498] usbhid: USB HID core driver
+[    2.284476] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 (0,8000003f) counters available
+[    2.284476] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 (0,8000003f) counters available
+[    2.293933] NET: Registered PF_PACKET protocol family
+[    2.293933] NET: Registered PF_PACKET protocol family
+[    2.300584] Key type dns_resolver registered
+[    2.300584] Key type dns_resolver registered
+[    2.452212] registered taskstats version 1
+[    2.452212] registered taskstats version 1
+[    2.456037] Loading compiled-in X.509 certificates
+[    2.456037] Loading compiled-in X.509 certificates
+[    2.516347] Demotion targets for Node 0: null
+[    2.516347] Demotion targets for Node 0: null
+[    2.521036] Key type .fscrypt registered
+[    2.521036] Key type .fscrypt registered
+[    2.521869] Key type fscrypt-provisioning registered
+[    2.521869] Key type fscrypt-provisioning registered
+[    2.535224] of_cfs_init
+[    2.535224] of_cfs_init
+[    2.541278] of_cfs_init: OK
+[    2.541278] of_cfs_init: OK
+[    2.557276] clk: Disabling unused clocks
+[    2.557276] clk: Disabling unused clocks
+[    2.558938] PM: genpd: Disabling unused power domains
+[    2.558938] PM: genpd: Disabling unused power domains
+[    2.582216] check access for rdinit=/init failed: -2, ignoring
+[    2.582216] check access for rdinit=/init failed: -2, ignoring
+[    2.611363] /dev/root: Can't lookup blockdev
+[    2.611363] /dev/root: Can't lookup blockdev
+[    2.613749] VFS: Cannot open root device "" or unknown-block(0,0): error -19
+[    2.613749] VFS: Cannot open root device "" or unknown-block(0,0): error -19
+[    2.614969] Please append a correct "root=" boot option; here are the available partitions:
+[    2.614969] Please append a correct "root=" boot option; here are the available partitions:
+[    2.617188] 0100            4096 ram0 
+[    2.617188] 0100            4096 ram0 
+[    2.617524]  (driver?)
+[    2.617524]  (driver?)
+[    2.618790] 0101            4096 ram1 
+[    2.618790] 0101            4096 ram1 
+[    2.618869]  (driver?)
+[    2.618869]  (driver?)
+[    2.620449] 0102            4096 ram2 
+[    2.620449] 0102            4096 ram2 
+[    2.620523]  (driver?)
+[    2.620523]  (driver?)
+[    2.621754] 0103            4096 ram3 
+[    2.621754] 0103            4096 ram3 
+[    2.621845]  (driver?)
+[    2.621845]  (driver?)
+[    2.622813] 0104            4096 ram4 
+[    2.622813] 0104            4096 ram4 
+[    2.622885]  (driver?)
+[    2.622885]  (driver?)
+[    2.624245] 0105            4096 ram5 
+[    2.624245] 0105            4096 ram5 
+[    2.624333]  (driver?)
+[    2.624333]  (driver?)
+[    2.625412] 0106            4096 ram6 
+[    2.625412] 0106            4096 ram6 
+[    2.625488]  (driver?)
+[    2.625488]  (driver?)
+[    2.626576] 0107            4096 ram7 
+[    2.626576] 0107            4096 ram7 
+[    2.626659]  (driver?)
+[    2.626659]  (driver?)
+[    2.628085] 0108            4096 ram8 
+[    2.628085] 0108            4096 ram8 
+[    2.628159]  (driver?)
+[    2.628159]  (driver?)
+[    2.629265] 0109            4096 ram9 
+[    2.629265] 0109            4096 ram9 
+[    2.629331]  (driver?)
+[    2.629331]  (driver?)
+[    2.630394] 010a            4096 ram10 
+[    2.630394] 010a            4096 ram10 
+[    2.630464]  (driver?)
+[    2.630464]  (driver?)
+[    2.631569] 010b            4096 ram11 
+[    2.631569] 010b            4096 ram11 
+[    2.631638]  (driver?)
+[    2.631638]  (driver?)
+[    2.633028] 010c            4096 ram12 
+[    2.633028] 010c            4096 ram12 
+[    2.633101]  (driver?)
+[    2.633101]  (driver?)
+[    2.634227] 010d            4096 ram13 
+[    2.634227] 010d            4096 ram13 
+[    2.634292]  (driver?)
+[    2.634292]  (driver?)
+[    2.635390] 010e            4096 ram14 
+[    2.635390] 010e            4096 ram14 
+[    2.635454]  (driver?)
+[    2.635454]  (driver?)
+[    2.636827] 010f            4096 ram15 
+[    2.636827] 010f            4096 ram15 
+[    2.636898]  (driver?)
+[    2.636898]  (driver?)
+[    2.638310] List of all bdev filesystems:
+[    2.638310] List of all bdev filesystems:
+[    2.639012]  ext3
+[    2.639012]  ext3
+[    2.639142]  ext2
+[    2.639142]  ext2
+[    2.639520]  ext4
+[    2.639520]  ext4
+[    2.640100]  vfat
+[    2.640100]  vfat
+[    2.640462]  msdos
+[    2.640462]  msdos
+[    2.640807]  f2fs
+[    2.640807]  f2fs
+[    2.641219] 
+[    2.641219] 
+[    2.642740] Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(0,0)
+[    2.642740] Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(0,0)
+[    2.645662] CPU: 0 UID: 0 PID: 1 Comm: swapper/0 Not tainted 6.18.70-v8-danish+ #1 PREEMPT 
+[    2.645662] CPU: 0 UID: 0 PID: 1 Comm: swapper/0 Not tainted 6.18.70-v8-danish+ #1 PREEMPT 
+[    2.647621] Hardware name: linux,dummy-virt (DT)
+[    2.647621] Hardware name: linux,dummy-virt (DT)
+[    2.649114] Call trace:
+[    2.649114] Call trace:
+[    2.650211]  show_stack+0x20/0x38 (C)
+[    2.650211]  show_stack+0x20/0x38 (C)
+[    2.653124]  dump_stack_lvl+0x34/0x90
+[    2.653124]  dump_stack_lvl+0x34/0x90
+[    2.654078]  dump_stack+0x18/0x28
+[    2.654078]  dump_stack+0x18/0x28
+[    2.654896]  vpanic+0x2e4/0x330
+[    2.654896]  vpanic+0x2e4/0x330
+[    2.655654]  panic+0x68/0x70
+[    2.655654]  panic+0x68/0x70
+[    2.656261]  mount_root_generic+0x290/0x378
+[    2.656261]  mount_root_generic+0x290/0x378
+[    2.656943]  mount_root+0x17c/0x348
+[    2.656943]  mount_root+0x17c/0x348
+[    2.657493]  prepare_namespace+0x74/0x2b8
+[    2.657493]  prepare_namespace+0x74/0x2b8
+[    2.658247]  kernel_init_freeable+0x378/0x3c0
+[    2.658247]  kernel_init_freeable+0x378/0x3c0
+[    2.659163]  kernel_init+0x28/0x1f8
+[    2.659163]  kernel_init+0x28/0x1f8
+[    2.659884]  ret_from_fork+0x10/0x20
+[    2.659884]  ret_from_fork+0x10/0x20
+[    2.661932] Kernel Offset: 0x1284000000 from 0xffffffc080000000
+[    2.661932] Kernel Offset: 0x1284000000 from 0xffffffc080000000
+[    2.662998] PHYS_OFFSET: 0x40000000
+[    2.662998] PHYS_OFFSET: 0x40000000
+[    2.663778] CPU features: 0x080000,04027800,40004000,0400421b
+[    2.663778] CPU features: 0x080000,04027800,40004000,0400421b
+[    2.664853] Memory Limit: none
+[    2.664853] Memory Limit: none
+[    2.666764] ---[ end Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(0,0) ]---
+[    2.666764] ---[ end Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(0,0) ]---
+
